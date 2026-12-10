@@ -6,20 +6,20 @@
 /*   By: lemmerli <lemmerli@student.42heilbronn.de> +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 13:27:58 by lemmerli          #+#    #+#             */
-/*   Updated: 2026/11/12 19:05:15 by lemmerli         ###   ########.fr       */
+/*   Updated: 2026/12/10 17:26:30 by lemmerli         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "codexion.h"
 
-int	ft_is_digit(char c)
+static int	ft_is_digit(char c)
 {
 	if (c >= '0' && c <= '9')
 		return (1);
 	return (0);
 }
 
-int	check_input(char *s)
+static int	check_input(char *s)
 {
 	long	res;
 	int		i;
@@ -40,7 +40,7 @@ int	check_input(char *s)
 	return (res);
 }
 
-int	check_scheduler(char *s, t_args *args)
+static int	check_scheduler(char *s, t_args *args)
 {
 	if (strcmp(s, "fifo") == 0)
 	{
@@ -55,7 +55,7 @@ int	check_scheduler(char *s, t_args *args)
 	return (print_error("scheduler must be 'fifo' or 'edf'"));
 }
 
-int	check_zeros(t_args *args)
+static int	check_zeros(t_args *args)
 {
 	if (args->number_of_coders == 0)
 		return (print_error("number_of_coders must be at least 1"));
