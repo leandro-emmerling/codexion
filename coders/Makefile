@@ -4,7 +4,8 @@ SRC_DIR = 	./
 SRC = 		main.c \
 			parsing.c \
 			utils.c \
-			time_utils.c
+			time_utils.c \
+			init.c
 
 HD = $(SRC_DIR)codexion.h
 
