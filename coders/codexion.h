@@ -6,7 +6,7 @@
 /*   By: lemmerli <lemmerli@student.42heilbronn.de> +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 13:28:02 by lemmerli          #+#    #+#             */
-/*   Updated: 2026/12/11 15:21:47 by lemmerli         ###   ########.fr       */
+/*   Updated: 2026/12/11 16:08:22 by lemmerli         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -81,5 +81,6 @@ long long	get_time_ms(void);
 void		sleep_in_steps(long long dur);
 int			init_sim(t_sim *sim);
 void		cleanup_sim(t_sim *sim);
+int			is_stopped(t_sim *sim)
 
 #endif
